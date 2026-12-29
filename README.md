@@ -31,3 +31,14 @@ All examples are anonymized. Employer names, internal program names, confidentia
 
 This is a supporting work-sample library, not a mirror of the main website. Files are written in plain Markdown so the reasoning is easy to inspect, link, and reuse.
 
+
+
+## AI product management evidence
+
+**Target users:** AI content, developer experience and knowledge-platform teams. The product hypothesis is that explicit evaluation and evidence improve trust before scaling generation.
+
+- [AI Content Quality Lab V1–V6](AI_CONTENT_QUALITY_LAB.md): quality rubric, claim/evidence evaluation, human-review routing and regression; downloadable reference implementation with sample data. [Tutorial](AI_CONTENT_QUALITY_LAB_TUTORIAL.md) and [code archive](ai-content-quality-lab-complete-v1-v6.zip).
+- [Developer documentation knowledge graph](ai-knowledge-systems/developer-documentation-knowledge-graph.md): prototype decisions about relationships and retrieval.
+- [Quality and evaluation](quality-and-evaluation/): risk-aware evaluation and acceptance criteria.
+
+**Validation:** run the reference suite and inspect the results; use held-out cases and independent human reviews for real model comparisons. Adoption, production performance and business impact require measured evidence. These are independent work samples, separate from employment outcomes.
